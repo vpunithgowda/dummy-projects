@@ -18,6 +18,9 @@ class binary{
         public int randomanswer(){
             return 1;
         }
+        public int secondpullrequest(){
+            return 5;
+        }
      public static  void main(String args[]){
         System.out.println(" hi good morning everyone");
         int[] arr={1,2,3,4,5};
